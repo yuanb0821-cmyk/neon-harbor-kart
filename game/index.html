@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Harbor Kart</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800" aria-label="Neon Harbor Kart game canvas"></canvas>
+  <section id="menu" aria-label="Race menu">
+    <p class="eyebrow">SUNSET GRAND PRIX · 8 KARTS · 3 LAPS</p>
+    <h1>NEON<br>HARBOR KART</h1>
+    <p class="tagline">Drift the harbor curves, grab an item, take the pier shortcut — and cross the finish first.</p>
+    <button id="start-btn" type="button">▶ START RACE</button>
+    <div class="controls">
+      <span><b>W / ↑</b> accelerate</span><span><b>S / ↓</b> brake</span>
+      <span><b>A D / ← →</b> steer</span><span><b>Shift</b> drift</span>
+      <span><b>Space / click</b> use item</span><span><b>P</b> pause</span><span><b>M</b> mute</span>
+    </div>
+  </section>
+  <section id="results" hidden aria-label="Race results"></section>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
